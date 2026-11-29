@@ -18,7 +18,7 @@ guiding the browser through the existing-card/new-card workflow.
 1. Sign in to the Brunei E-Arrival Card portal and open the **E-Arrival Cards** dialog.
 2. Open **Developer Tools** in your browser (`F12`) and switch to the **Console** tab.
 3. Paste the contents of `console/00-extract-then-autofill.js` to run the automated workflow.
-3. Alternatively, for a guided two-step workflow:
+4. Alternatively, for a guided two-step workflow:
     - Open an existing card and paste the contents of `console/01-extract.js`.
     - Open or create a blank card and paste the contents of `console/02-autofill.js`.
 
