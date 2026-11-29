@@ -36,7 +36,7 @@ Card**, setting each field directly instead of passing values through a URL.
 
 1. Sign in to the Brunei E-Arrival Card portal and open the **E-Arrival Cards** dialog.
 2. Open **Developer Tools** (`F12`) and switch to the **Console** tab.
-3. Read the script, then paste the contents of `console/00-extract-then-autofill.js` to run the automated workflow.
+3. Paste the contents of `console/00-extract-then-autofill.js` to run the automated workflow.
 4. Alternatively, use the guided two-step workflow:
     - Open an existing card and paste `console/01-extract.js`.
     - Open a blank card with **Create E-Arrival Card** and paste `console/02-autofill.js`.
